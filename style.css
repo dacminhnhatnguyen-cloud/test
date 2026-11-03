@@ -1,0 +1,43 @@
+
+title {
+    color: green
+}
+body{
+    background-color: #080c0b;
+h1{
+    color: #00ff88;
+    text-align: center;
+}
+h2{
+    color: #00ff88;
+    text-align: center;
+}
+.terminal {
+    width: 700px;
+    height: 400px;
+    background-color: #101715;
+    border: 1px solid #00ff88;
+    border-radius: 10px;
+    margin: 40px auto;
+}
+.terminal-header {
+    background-color: #1d3028;
+    color: #00ff88;
+    padding: 15px;
+    text-align: center;
+}
+.terminal-body {
+    padding: 20px;
+    color: #00ff88;
+    font-family: monospace;
+}
+button {
+    background-color: #080c0b;
+    color: #00ff88;
+    border: 1px solid #00ff88;
+    padding: 12px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+}
